@@ -610,7 +610,7 @@ export const Sky = () => {
               </div>
 
               <div className="sky-cert" onMouseEnter={sound.hover}>
-                <img src="https://images.credly.com/size/680x680/images/b3885091-25bc-42d0-8989-34cca82f3056/image.png" alt="AWS Serverless Demonstrated microcredential badge" width="88" height="88" />
+                <img src="/sky/aws-serverless.png" alt="AWS Serverless Demonstrated microcredential badge" width="88" height="88" />
                 <div className="sky-cert-text">
                   <h2>AWS Serverless Demonstrated</h2>
                   <p>Amazon Web Services · Dec 2026</p>
