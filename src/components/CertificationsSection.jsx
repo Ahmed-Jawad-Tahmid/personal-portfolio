@@ -23,6 +23,16 @@ const certifications = [
     verifyUrl: "https://www.credly.com/badges/23c53cd1-f029-4846-a00b-3b5b64ab99b8/public_url",
   },
   {
+    title: "AWS Serverless Demonstrated",
+    code: "Microcredential",
+    issuer: "Amazon Web Services Training and Certification",
+    date: "Dec 2026",
+    badgeImg: "https://images.credly.com/size/680x680/images/b3885091-25bc-42d0-8989-34cca82f3056/image.png",
+    borderColor: "border-fuchsia-500/30",
+    verifyLabel: "View on Credly",
+    verifyUrl: "https://www.credly.com/badges/a9a65060-9d82-4d8d-9490-3ddb8e916adc/public_url",
+  },
+  {
     title: "DevOps Foundations: The Core Principles and Practices",
     code: "Microsoft Learn",
     issuer: "Microsoft",
