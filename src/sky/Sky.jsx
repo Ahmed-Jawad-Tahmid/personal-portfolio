@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { ArrowUpRight, FileText, MapPin, MessageSquare, PawPrint } from "lucide-react";
+import { ArrowUpRight, Database, Dumbbell, FileText, MapPin, MessageSquare, PawPrint, Receipt } from "lucide-react";
 import { useCalgary } from "./useCalgary";
 import { useSound } from "./useSound";
 import { buildSky, makeDrops, makeGusts, CLOUDS, STARS, WEATHERS, WINDS, WIND_LOOK } from "./skyLogic";
@@ -378,7 +378,7 @@ export const Sky = () => {
           <p className="sky-hello">{sky.greeting}, I'm</p>
           <h1 className="sky-name">Jawad</h1>
           <p className="sky-tagline">
-            A final-year computer science student at the University of Calgary who likes building things that end up
+            A computer science graduate of the University of Calgary (December 2026) who likes building things that end up
             being useful. Looking for a new-grad software role.
           </p>
         </main>
@@ -403,11 +403,11 @@ export const Sky = () => {
             <div className="sky-panel sky-stack">
               <div className="sky-chips is-large">
                 <span className="sky-chip">Calgary, AB</span>
-                <span className="sky-chip">Graduating Dec 2026</span>
+                <span className="sky-chip">Graduated Dec 2026</span>
                 <span className="sky-chip is-accent">Open to new-grad roles</span>
               </div>
               <p>
-                CS student at UCalgary, graduating in December 2026. I've spent two summers doing research, picked up some AWS certs, 
+                I graduated from the University of Calgary in December 2026 with a BSc in Computer Science, and I'm looking for new-grad software roles. I've spent two summers doing research, picked up some AWS certs, 
                 spent my free time building things, meeting good people and discovering places with great food.
               </p>
               <p>
@@ -470,6 +470,48 @@ export const Sky = () => {
 
           {tab === "projects" && (
             <div className="sky-panel sky-projects">
+              <article className="sky-project" onMouseEnter={sound.hover}>
+                <div className="sky-icon" aria-hidden="true"><Dumbbell size={30} /></div>
+                <h2>Smart Gym Scheduling Platform</h2>
+                <p>Live gym busyness and AI-powered visit recommendations, plus a staff dashboard for equipment, announcements and usage reports.</p>
+                <div className="sky-chips">
+                  {["React", "TypeScript", "Node", "Express", "DynamoDB", "Gemini API"].map((x) => (
+                    <span key={x} className="sky-chip">{x}</span>
+                  ))}
+                </div>
+                <a className="sky-link" href="https://github.com/Ahmed-Jawad-Tahmid/smart-gym-platform" target="_blank" rel="noreferrer">
+                  See the code <ArrowUpRight size={18} aria-hidden="true" />
+                </a>
+              </article>
+
+              <article className="sky-project" onMouseEnter={sound.hover}>
+                <div className="sky-icon" aria-hidden="true"><Receipt size={30} /></div>
+                <h2>Invoice &amp; Receipt Processing</h2>
+                <p>A serverless AWS app that pulls data out of invoices with Textract and serves it over a REST API. Terraform for dev and prod, with a 99.5% job success rate.</p>
+                <div className="sky-chips">
+                  {["Lambda", "S3", "Textract", "Terraform", "CloudWatch"].map((x) => (
+                    <span key={x} className="sky-chip">{x}</span>
+                  ))}
+                </div>
+                <a className="sky-link" href="https://github.com/Ahmed-Jawad-Tahmid/Automated-Invoice-and-Receipt-Processing-System" target="_blank" rel="noreferrer">
+                  See the code <ArrowUpRight size={18} aria-hidden="true" />
+                </a>
+              </article>
+
+              <article className="sky-project" onMouseEnter={sound.hover}>
+                <div className="sky-icon" aria-hidden="true"><Database size={30} /></div>
+                <h2>Cloud Workload Prediction</h2>
+                <p>Co-built an ELT pipeline that turns 247M rows of Alibaba cluster data into ML forecasting features, on an S3 lakehouse that cut data scanned per query by 22x.</p>
+                <div className="sky-chips">
+                  {["S3", "Athena", "Glue", "SQL", "Parquet"].map((x) => (
+                    <span key={x} className="sky-chip">{x}</span>
+                  ))}
+                </div>
+                <a className="sky-link" href="https://github.com/SagesseAriyanto/SENG-550-Final-Project/tree/main/Group_9_SENG550_CloudWorkloadPrediction_Demo" target="_blank" rel="noreferrer">
+                  See the code <ArrowUpRight size={18} aria-hidden="true" />
+                </a>
+              </article>
+
               <article className="sky-project" onMouseEnter={sound.hover}>
                 <div className="sky-icon" aria-hidden="true"><MapPin size={30} /></div>
                 <h2>VistaShare</h2>
@@ -563,6 +605,18 @@ export const Sky = () => {
                 </div>
                 <span className="sky-chip">CLF-C02</span>
                 <a className="sky-link" href="https://www.credly.com/badges/00f953ad-d30d-4607-adad-b81c9e2a92df/public_url" target="_blank" rel="noreferrer">
+                  Verify <ArrowUpRight size={18} aria-hidden="true" />
+                </a>
+              </div>
+
+              <div className="sky-cert" onMouseEnter={sound.hover}>
+                <img src="https://images.credly.com/size/680x680/images/b3885091-25bc-42d0-8989-34cca82f3056/image.png" alt="AWS Serverless Demonstrated microcredential badge" width="88" height="88" />
+                <div className="sky-cert-text">
+                  <h2>AWS Serverless Demonstrated</h2>
+                  <p>Amazon Web Services · Dec 2026</p>
+                </div>
+                <span className="sky-chip">Microcredential</span>
+                <a className="sky-link" href="https://www.credly.com/badges/a9a65060-9d82-4d8d-9490-3ddb8e916adc/public_url" target="_blank" rel="noreferrer">
                   Verify <ArrowUpRight size={18} aria-hidden="true" />
                 </a>
               </div>
