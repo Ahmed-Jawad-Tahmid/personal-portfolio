@@ -18,7 +18,11 @@ export const AboutSection = () => {
             </h3>
 
             <p className="text-muted-foreground">
-              I'm a Developer who Loves Building Cool Stuff that actually does something useful.
+              I graduated from the University of Calgary in December 2026 with a BSc in Computer Science, and I'm now looking for new grad software roles.
+            </p>
+
+            <p className="text-muted-foreground">
+              I love building things that actually do something useful.
             </p>
 
             <p className="text-muted-foreground">
